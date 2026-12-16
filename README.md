@@ -44,11 +44,15 @@ OWpConfX is an offline, read-only WordPress configuration and deployment auditor
 
 ## 🚀 Usage
 
-
 ```bash
-./OWpConfX --scan -f sarif -o wpconf.sarif
-./OWpConfX --config /var/www/html/wp-config.php
-./OWpConfX -r /mnt/image --fail-on high --json
+./OWpConfX /var/www/html
+./OWpConfX --config /etc/wordpress/wp-config.php
+./OWpConfX --discover /var/www
+./OWpConfX /var/www/html --sarif -o owpconfx.sarif --min-severity medium --fail-on high
+./OWpConfX --list-rules --format md
+./OWpConfX --explain WPC-010
+./OWpConfX --template wp-config > wp-config.php
+./OWpConfX --salts
 ./OWpConfX --demo
 ./OWpConfX --help
 ```
