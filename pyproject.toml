@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "owpconfx"
+version = "1.0"
+description = "Offline, read-only WordPress installation configuration hardening auditor — parses wp-config.php with a built-in PHP tokenizer and expression evaluator (no PHP executed), audits keys & salts, debug, database, auto-updates, cookies, filesystem and meta, plus webroot hygiene (xmlrpc / REST / .htaccess / mu-plugins / leftover backups), wp-content, plugin & theme inventory and permissions; severity-scored into a grade, with hardened-config templates, salt generation and TXT / Markdown / JSON / CSV / SARIF export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["wordpress", "wp-config", "hardening", "security-audit", "sarif", "php", "webroot", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OWpConfX = "owpconfx.entry_point:main"
+
+[tool.setuptools]
+packages = ["owpconfx"]

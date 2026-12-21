@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OWpConfX
+Comment=Offline WordPress installation configuration hardening auditor
+Exec=OWpConfX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OWeb;
+Keywords=OWpConfX;owlsec;security;wordpress;wp-config;hardening;
+StartupNotify=true
