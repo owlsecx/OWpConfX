@@ -8,7 +8,7 @@ version = "1.0"
 description = "Offline, read-only WordPress installation configuration hardening auditor — parses wp-config.php with a built-in PHP tokenizer and expression evaluator (no PHP executed), audits keys & salts, debug, database, auto-updates, cookies, filesystem and meta, plus webroot hygiene (xmlrpc / REST / .htaccess / mu-plugins / leftover backups), wp-content, plugin & theme inventory and permissions; severity-scored into a grade, with hardened-config templates, salt generation and TXT / Markdown / JSON / CSV / SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["wordpress", "wp-config", "hardening", "security-audit", "sarif", "php", "webroot", "owlsec"]
 classifiers = [
